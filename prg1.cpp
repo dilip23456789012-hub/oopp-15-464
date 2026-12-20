@@ -1,17 +1,16 @@
 #include <iostream>
 using namespace std;
 
-// Call by Value
+
 void value(int x) {
 x = 20;
 }
 
-// Call by Reference
+
 void reference(int &x) {
 x = 20;
 }
 
-// Call by Address
 void address(int *x) {
 *x = 20;
 }
